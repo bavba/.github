@@ -6,7 +6,11 @@ My background brings together mathematics, financial markets and software engine
 
 **Datanauts: Lunar Landing Site Navigator (NASA International Space Apps Challenge 2026)**
 
-An interactive 2D/3D platform for exploring the lunar south pole and analysing potential landing sites. It brings together terrain visualisation, illumination and visibility analysis, and mission and traverse planning.
+An interactive 2D/3D geospatial platform for exploring the lunar south pole and analysing potential landing sites. It integrates NASA lunar datasets (LRO, LROC and LOLA) with multi-projection cartography, combining equidistant cylindrical and polar stereographic projections on the IAU Moon 2000 reference system.
+
+The platform features a TypeScript implementation of the USGS Lunar Grid Reference System (LGRS), supporting LTM/LPS zones and multiple spatial resolutions for structured lunar coordinate indexing. It also incorporates time-dependent solar illumination, lunar terminator and Earth visibility analysis, with JPL SPICE (DE440) ephemeris integration in progress.
+
+Configurable multi-criteria mission scenarios allow users to evaluate candidate landing regions for crewed exploration, water-ice prospecting, permanent infrastructure, radio astronomy, geophysics and subsurface exploration. Future development aims to extend these capabilities towards rover traverse and EVA route planning.
 
 <p align="center">
   <img
