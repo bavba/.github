@@ -10,7 +10,7 @@ An interactive 2D/3D platform for exploring the lunar south pole and analysing p
 
 <p align="center">
   <img
-    src="./assets/lunar-landing-navigator.png"
+    src="/assets/lunar-landing-navigator.png"
     width="100%"
     alt="Lunar Landing Site Navigator — Interactive 2D/3D lunar south pole explorer"
   />
@@ -28,7 +28,9 @@ An interactive 2D/3D platform for exploring the lunar south pole and analysing p
 
 **Lainapp: SwarMeshX**
 
-An ongoing project exploring distributed computing and decentralised coordination between multiple agents in changing indoor and outdoor environments. Open-source release in progress.
+A distributed spatial intelligence framework that represents dynamic bounded indoor–outdoor environments as a real-time metric-semantic knowledge graph indexed on H3 discrete spatial grids. By fusing static geometric priors with hybrid mobile crowdsensing and human-in-the-loop observations, the architecture maintains spatio-temporal semantic accuracy. Governance is handled by a decentralized multi-agent system that models confidence decay and solves multi-objective task allocation across proximity, agent reliability, energy constraints, and network topology, to achieve self-correcting semantic consistency. 
+
+*Open-source release in progress.*
 
 <p align="center">
   <a href="https://github.com/Lainapp" title="Lainapp">
@@ -91,15 +93,15 @@ An ongoing project exploring distributed computing and decentralised coordinatio
   <a href="https://kafka.apache.org/" title="Apache Kafka"><img src="https://skillicons.dev/icons?i=kafka" height="42" alt="Apache Kafka" /></a>
 </p>
 
-#### 4. Data Science & AI/ML
+#### 4. Data Science & AI/ML/CV
 
-**Data Science & Analytics**
+**Data Science**
 
 <p align="left">
-  <a href="https://numpy.org/" title="NumPy"><img src="./assets/logos/numpy.svg" height="42" alt="NumPy" /></a>
+  <a href="https://numpy.org/" title="NumPy"><img src="/assets/logos/numpy.svg" height="42" alt="NumPy" /></a>
   <a href="https://pandas.pydata.org/" title="Pandas"><img src="https://cdn.simpleicons.org/pandas/150458" height="42" alt="Pandas" /></a>
   <a href="https://scipy.org/" title="SciPy"><img src="https://cdn.simpleicons.org/scipy/8CAAE6" height="42" alt="SciPy" /></a>
-  <a href="https://matplotlib.org/" title="Matplotlib"><img src="./assets/logos/matplotlib.svg" height="42" alt="Matplotlib" /></a>
+  <a href="https://matplotlib.org/" title="Matplotlib"><img src="/assets/logos/matplotlib.svg" height="42" alt="Matplotlib" /></a>
   <a href="https://jupyter.org/" title="Jupyter"><img src="https://skillicons.dev/icons?i=jupyter" height="42" alt="Jupyter" /></a>
 </p>
 
@@ -114,7 +116,7 @@ An ongoing project exploring distributed computing and decentralised coordinatio
   <a href="https://mediapipe.dev/" title="MediaPipe"><img src="https://cdn.simpleicons.org/mediapipe/0097A7" height="42" alt="MediaPipe" /></a>
 </p>
 
-#### 5. Cloud, DevOps & Infrastructure
+#### 5. Cloud, DevOps & Infra
 
 <p align="left">
   <a href="https://aws.amazon.com/" title="AWS"><img src="https://skillicons.dev/icons?i=aws" height="42" alt="AWS" /></a>
@@ -144,7 +146,7 @@ An ongoing project exploring distributed computing and decentralised coordinatio
 #### 7. Scientific Computing & Mathematics
 
 <p align="left">
-  <a href="https://www.mathworks.com/products/matlab.html" title="MATLAB"><img src="./assets/logos/matlab.png" height="42" alt="MATLAB" /></a>
+  <a href="https://www.mathworks.com/products/matlab.html" title="MATLAB"><img src="/assets/logos/matlab.png" height="42" alt="MATLAB" /></a>
   <a href="https://www.wolfram.com/mathematica/" title="Wolfram Mathematica"><img src="https://cdn.simpleicons.org/wolframmathematica/DD1100" height="42" alt="Wolfram Mathematica" /></a>
   <a href="https://www.sympy.org/" title="SymPy"><img src="https://cdn.simpleicons.org/sympy/3B5526" height="42" alt="SymPy" /></a>
   <a href="https://lean-lang.org/" title="Lean 4"><img src="https://cdn.simpleicons.org/leanpub/000000" height="42" alt="Lean 4" /></a>
@@ -163,7 +165,7 @@ An ongoing project exploring distributed computing and decentralised coordinatio
 **Penetration Testing & Application Security**
 
 <p align="left">
-  <a href="https://www.metasploit.com/" title="Metasploit"><img src="./assets/logos/metasploit.svg" height="42" alt="Metasploit" /></a>
+  <a href="https://www.metasploit.com/" title="Metasploit"><img src="/assets/logos/metasploit.svg" height="42" alt="Metasploit" /></a>
   <a href="https://portswigger.net/burp" title="Burp Suite"><img src="https://cdn.simpleicons.org/burpsuite/FF6633" height="42" alt="Burp Suite" /></a>
   <a href="https://www.zaproxy.org/" title="OWASP ZAP"><img src="https://cdn.simpleicons.org/owasp/00549E" height="42" alt="OWASP ZAP" /></a>
 </p>
@@ -171,13 +173,13 @@ An ongoing project exploring distributed computing and decentralised coordinatio
 **Security Monitoring & Analysis**
 
 <p align="left">
-  <a href="https://www.splunk.com/" title="Splunk"><img src="./assets/logos/splunk.svg" height="42" alt="Splunk" /></a>
+  <a href="https://www.splunk.com/" title="Splunk"><img src="/assets/logos/splunk.svg" height="42" alt="Splunk" /></a>
 </p>
 
 
 #### 9. GIS 
 
-**Spatial Databases, Indexing & Web Mapping**
+**Spatial Analysis, Indexing & Web Mapping**
 
 <p align="left">
   <a href="https://qgis.org" title="QGIS"><img src="https://cdn.simpleicons.org/qgis/589632" height="42" alt="QGIS" /></a>
@@ -187,16 +189,16 @@ An ongoing project exploring distributed computing and decentralised coordinatio
   <a href="https://openlayers.org" title="OpenLayers"><img src="https://cdn.simpleicons.org/openlayers/1F6B75" height="42" alt="OpenLayers" /></a>
 </p>
 
-**Geospatial Python & Raster/Vector Processing**
+**Raster/Vector Processing**
 
 <p align="left">
-  <a href="https://gdal.org" title="GDAL"><img src="./assets/logos/gdal.png" height="42" alt="GDAL" /></a>
-  <a href="https://geopandas.org" title="GeoPandas"><img src="./assets/logos/geopandas.svg" height="42" alt="GeoPandas" /></a>
-  <a href="https://shapely.readthedocs.io" title="Shapely"><img src="./assets/logos/shapely.svg" height="42" alt="Shapely" /></a>
-  <a href="https://rasterio.readthedocs.io" title="Rasterio"><img src="./assets/logos/rasterio.png" height="42" alt="Rasterio" /></a>
+  <a href="https://gdal.org" title="GDAL"><img src="/assets/logos/gdal.png" height="42" alt="GDAL" /></a>
+  <a href="https://geopandas.org" title="GeoPandas"><img src="/assets/logos/geopandas.svg" height="42" alt="GeoPandas" /></a>
+  <a href="https://shapely.readthedocs.io" title="Shapely"><img src="/assets/logos/shapely.svg" height="42" alt="Shapely" /></a>
+  <a href="https://rasterio.readthedocs.io" title="Rasterio"><img src="/assets/logos/rasterio.png" height="42" alt="Rasterio" /></a>
 </p>
 
-#### 10. Design & Visualization
+#### 10. Design & Prototyping
 
 <p align="left">
   <a href="https://www.figma.com/" title="Figma"><img src="https://skillicons.dev/icons?i=figma" height="42" alt="Figma" /></a>
@@ -206,5 +208,5 @@ An ongoing project exploring distributed computing and decentralised coordinatio
 </p>
 
 <p align="center">
-  <sub>This is a collection of technologies, tools, and frameworks I've studied and worked with throughout my academic and professional journey. While my depth of experience varies across them, this list reflects the ecosystems I've explored, built with, and found interesting along the way.</sub>
+  <sub>Note: This is a collection of technologies, tools, and frameworks I've studied and worked with throughout my academic and professional journey. While my depth of experience varies across them, this list reflects the ecosystems I've explored, built with, and found interesting along the way.</sub>
 </p>
