@@ -30,11 +30,9 @@ Configurable multi-criteria mission scenarios allow users to evaluate candidate 
   </a>
 </p>
 
-**Lainapp: SwarMeshX**
+**Lainapp**
 
 A distributed spatial intelligence framework that represents dynamic bounded indoor–outdoor environments as a real-time metric-semantic knowledge graph indexed on H3 discrete spatial grids. By fusing static geometric priors with hybrid mobile crowdsensing and human-in-the-loop observations, the architecture maintains spatio-temporal semantic accuracy. Governance is handled by a decentralized multi-agent system that models confidence decay and solves multi-objective task allocation across proximity, agent reliability, energy constraints, and network topology, to achieve self-correcting semantic consistency. 
-
-*Open-source release in progress.*
 
 <p align="center">
   <a href="https://github.com/Lainapp" title="Lainapp">
