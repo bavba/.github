@@ -20,6 +20,21 @@ Going down the rabbit hole of ZKPs, MPC, threshold cryptography, quantum-safe pr
 
 ### Current projects:
 
+**Lainapp**
+
+A distributed spatial intelligence framework that represents dynamic bounded indoor–outdoor environments as a real-time metric-semantic knowledge graph indexed on H3 discrete spatial grids. By fusing static geometric priors with hybrid mobile crowdsensing and human-in-the-loop observations, the architecture maintains spatio-temporal semantic accuracy. Governance is handled by a decentralized multi-agent system that models confidence decay and solves multi-objective task allocation across proximity, agent reliability, energy constraints, and network topology. 
+
+<p align="center">
+  <a href="https://github.com/Lainapp" title="Lainapp">
+    <img
+      src="https://img.shields.io/badge/Lainapp-181717?style=for-the-badge&logo=github&logoColor=white"
+      alt="Lainapp"
+      title="Lainapp"
+    />
+  </a>
+</p>
+
+
 **Datanauts: Lunar Landing Site Navigator (NASA International Space Apps Challenge 2026)**
 
 An interactive 2D/3D geospatial platform for exploring the lunar south pole and analysing potential landing sites. It integrates NASA lunar datasets (LRO, LROC and LOLA) with multi-projection cartography, combining equidistant cylindrical and polar stereographic projections on the IAU Moon 2000 reference system.
@@ -42,20 +57,6 @@ Configurable multi-criteria mission scenarios allow users to evaluate candidate 
       src="https://img.shields.io/badge/Datanauts-181717?style=for-the-badge&logo=github&logoColor=white"
       alt="Datanauts"
       title="Datanauts"
-    />
-  </a>
-</p>
-
-**Lainapp**
-
-A distributed spatial intelligence framework that represents dynamic bounded indoor–outdoor environments as a real-time metric-semantic knowledge graph indexed on H3 discrete spatial grids. By fusing static geometric priors with hybrid mobile crowdsensing and human-in-the-loop observations, the architecture maintains spatio-temporal semantic accuracy. Governance is handled by a decentralized multi-agent system that models confidence decay and solves multi-objective task allocation across proximity, agent reliability, energy constraints, and network topology. 
-
-<p align="center">
-  <a href="https://github.com/Lainapp" title="Lainapp">
-    <img
-      src="https://img.shields.io/badge/Lainapp-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="Lainapp"
-      title="Lainapp"
     />
   </a>
 </p>
