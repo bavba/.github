@@ -9,10 +9,14 @@ My background brings together mathematics, financial markets and software engine
 Just a few of the things keeping my browser tabs busy in my spare time.
 
 **Multi-Agent Systems & Game Theory:**
-Exploring how autonomous agents cooperate, compete, and coordinate under uncertainty. Currently interested in mechanism design, decentralized POMDPs, consensus protocols, task allocation, and robustness against noisy or untrusted sensor data.
+Exploring how autonomous agents cooperate, compete, and coordinate under uncertainty. Currently focused on mechanism design, decentralized POMDPs, consensus protocols, task allocation, and robustness against noisy or untrusted sensor data.
 
-**Applied & Post-Quantum Cryptography:**
-Going down the rabbit hole of ZKPs, MPC, threshold cryptography, QKD/QRNG, and post-quantum cryptographic schemes (lattice-based, hash-based, and code-based). Also digging into adversarial threat modelling.
+**Federated & Edge AI:** 
+Exploring peer-to-peer federated learning architectures where quantized AI models run low-latency inference and parameter-efficient fine-tuning (such as LoRA) directly on resource-constrained edge hardware. Interested in combining human-in-the-loop local adaptation with differential privacy, secure aggregation, and TEEs to enable private model updates and verifiable sharing of semantic context across asynchronous multi-agent networks.
+
+**Applied, Quantum & Post-Quantum Cryptography:**
+Going down the rabbit hole of ZKPs, MPC, threshold cryptography, quantum-safe primitives (QKD/QRNG), and post-quantum schemes (lattice-based, hash-based, and code-based), alongside adversarial threat modeling.
+
 
 ### Current projects:
 
@@ -44,7 +48,7 @@ Configurable multi-criteria mission scenarios allow users to evaluate candidate 
 
 **Lainapp**
 
-A distributed spatial intelligence framework that represents dynamic bounded indoor–outdoor environments as a real-time metric-semantic knowledge graph indexed on H3 discrete spatial grids. By fusing static geometric priors with hybrid mobile crowdsensing and human-in-the-loop observations, the architecture maintains spatio-temporal semantic accuracy. Governance is handled by a decentralized multi-agent system that models confidence decay and solves multi-objective task allocation across proximity, agent reliability, energy constraints, and network topology, to achieve self-correcting semantic consistency. 
+A distributed spatial intelligence framework that represents dynamic bounded indoor–outdoor environments as a real-time metric-semantic knowledge graph indexed on H3 discrete spatial grids. By fusing static geometric priors with hybrid mobile crowdsensing and human-in-the-loop observations, the architecture maintains spatio-temporal semantic accuracy. Governance is handled by a decentralized multi-agent system that models confidence decay and solves multi-objective task allocation across proximity, agent reliability, energy constraints, and network topology. 
 
 <p align="center">
   <a href="https://github.com/Lainapp" title="Lainapp">
