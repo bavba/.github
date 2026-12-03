@@ -1,6 +1,6 @@
 <h1 align="center">Mathematics · Software Engineering · GeoSpatial AI</h1>
 
-Exploring how intelligent systems can make reliable decisions and coordinate in complex environments, where information is incomplete, uncertainty is inevitable, and trust must be established.
+Exploring how intelligent systems can make reliable decisions and coordinate in complex environments, where information is incomplete (or asymmetric), uncertainty is intrinsic, and trust must be established.
 
 My background brings together mathematics, financial markets and software engineering. I started my career in quantitative finance, working across fixed income, credit, and derivatives, before moving into software development. More recently, my interests have shifted towards spatial computing.
 
