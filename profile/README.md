@@ -102,6 +102,8 @@ A distributed spatial intelligence framework that represents dynamic bounded ind
   <a href="https://www.mysql.com/" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql" height="42" alt="MySQL" /></a>
   <a href="https://www.sqlite.org/" title="SQLite"><img src="https://skillicons.dev/icons?i=sqlite" height="42" alt="SQLite" /></a>
   <a href="https://www.mongodb.com/" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb" height="42" alt="MongoDB" /></a>
+  <a href="https://neo4j.com/" title="Neo4j"><img src="/assets/logos/neo4j.svg" height="42" alt="Neo4j" height="42" alt="Neo4j" /></a>
+  <a href="https://memgraph.com/" title="Memgraph"><img src="/assets/logos/memgraph.svg" height="42" alt="Memgraph" /></a>
   <a href="https://redis.io/" title="Redis"><img src="https://skillicons.dev/icons?i=redis" height="42" alt="Redis" /></a>
   <a href="https://www.prisma.io/" title="Prisma"><img src="https://skillicons.dev/icons?i=prisma" height="42" alt="Prisma" /></a>
   <a href="https://kafka.apache.org/" title="Apache Kafka"><img src="https://skillicons.dev/icons?i=kafka" height="42" alt="Apache Kafka" /></a>
