@@ -1,6 +1,18 @@
 <h1 align="center">Mathematics · Software Engineering · GeoSpatial AI</h1>
 
-My background brings together mathematics, financial markets and software engineering. I started my career in quantitative finance, working across fixed income, credit, and derivatives, before moving into software development. More recently, my interests have shifted towards geospatial AI and spatial computing.
+Exploring how intelligent systems can make reliable decisions and coordinate in complex environments, where information is incomplete, uncertainty is inevitable, and trust must be established.
+
+My background brings together mathematics, financial markets and software engineering. I started my career in quantitative finance, working across fixed income, credit, and derivatives, before moving into software development. More recently, my interests have shifted towards spatial computing.
+
+### Current Interests:
+
+Just a few of the things keeping my browser tabs busy in my spare time.
+
+**Multi-Agent Systems & Game Theory:**
+Exploring how autonomous agents cooperate, compete, and coordinate under uncertainty. Currently interested in mechanism design, decentralized POMDPs, consensus protocols, task allocation, and robustness against noisy or untrusted sensor data.
+
+**Applied & Post-Quantum Cryptography:**
+Going down the rabbit hole of ZKPs, MPC, threshold cryptography, QKD/QRNG, and post-quantum cryptographic schemes (lattice-based, hash-based, and code-based). Also digging into adversarial threat modelling.
 
 ### Current projects:
 
