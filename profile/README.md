@@ -14,6 +14,9 @@ Exploring how autonomous agents cooperate, compete, and coordinate under uncerta
 **Federated & Edge AI:** 
 Exploring peer-to-peer federated learning architectures where quantized AI models run low-latency inference and parameter-efficient fine-tuning (such as LoRA) directly on resource-constrained edge hardware. Interested in combining human-in-the-loop local adaptation with differential privacy, secure aggregation, and TEEs to enable private model updates and verifiable sharing of semantic context across asynchronous multi-agent networks.
 
+**Agentic Mesh Routing:**
+Exploring decentralized routing architectures and self-organizing protocols for dynamic, geofenced peer-to-peer networks with evolving topologies. Interested in multi-hop communication, delay-tolerant networking, adaptive forwarding, and distributed resource allocation. Studying how autonomous nodes can adapt to changing network topologies and coordinate routing, relay selection, and computational task placement under node mobility, intermittent connectivity, resource constraints, and varying levels of trust.
+
 **Applied, Quantum & Post-Quantum Cryptography:**
 Going down the rabbit hole of ZKPs, MPC, threshold cryptography, quantum-safe primitives (QKD/QRNG), and post-quantum schemes (lattice-based, hash-based, and code-based), alongside adversarial threat modeling.
 
