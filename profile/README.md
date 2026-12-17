@@ -47,14 +47,6 @@ The platform features a TypeScript implementation of the USGS Lunar Grid Referen
 Configurable multi-criteria mission scenarios allow users to evaluate candidate landing regions for crewed exploration, water-ice prospecting, permanent infrastructure, radio astronomy, geophysics and subsurface exploration. Future development aims to extend these capabilities towards rover traverse and EVA route planning.
 
 <p align="center">
-  <img
-    src="/assets/lunar-landing-navigator.png"
-    width="100%"
-    alt="Lunar Landing Site Navigator — Interactive 2D/3D lunar south pole explorer"
-  />
-</p>
-
-<p align="center">
   <a href="https://github.com/Datanauts-Nasa-Space-Apps-Challenge" title="Datanauts">
     <img
       src="https://img.shields.io/badge/Datanauts-181717?style=for-the-badge&logo=github&logoColor=white"
@@ -138,6 +130,14 @@ Configurable multi-criteria mission scenarios allow users to evaluate candidate 
   <a href="https://huggingface.co/" title="Hugging Face"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="42" alt="Hugging Face" /></a>
   <a href="https://opencv.org/" title="OpenCV"><img src="https://skillicons.dev/icons?i=opencv" height="42" alt="OpenCV" /></a>
   <a href="https://mediapipe.dev/" title="MediaPipe"><img src="https://cdn.simpleicons.org/mediapipe/0097A7" height="42" alt="MediaPipe" /></a>
+</p>
+
+**Quantum Computing**
+
+<p align="left">
+  <a href="https://www.ibm.com/quantum" title="Qiskit"><img src="https://cdn.simpleicons.org/qiskit/6929C4" height="42" alt="Qiskit" /></a>
+  <a href="https://pennylane.ai/" title="PennyLane"><img src="/assets/logos/pennylane.png" height="42" alt="PennyLane" /></a>
+  <a href="https://quantumai.google/cirq" title="Cirq"><img src="/assets/logos/cirq.png" height="42" alt="Cirq" /></a>
 </p>
 
 #### 5. Cloud, DevOps & Infra
@@ -227,6 +227,7 @@ Configurable multi-criteria mission scenarios allow users to evaluate candidate 
 <p align="left">
   <a href="https://www.figma.com/" title="Figma"><img src="https://skillicons.dev/icons?i=figma" height="42" alt="Figma" /></a>
   <a href="https://www.blender.org/" title="Blender"><img src="https://skillicons.dev/icons?i=blender" height="42" alt="Blender" /></a>
+  <a href="https://www.autodesk.com/products/autocad/overview" title="AutoCAD"><img src="https://cdn.simpleicons.org/autodesk/0696D7" height="42" alt="AutoCAD" /></a>
   <a href="https://www.adobe.com/products/photoshop.html" title="Adobe Photoshop"><img src="https://skillicons.dev/icons?i=ps" height="42" alt="Adobe Photoshop" /></a>
   <a href="https://www.adobe.com/products/illustrator.html" title="Adobe Illustrator"><img src="https://skillicons.dev/icons?i=ai" height="42" alt="Adobe Illustrator" /></a>
 </p>
